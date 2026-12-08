@@ -36,6 +36,7 @@ Curated list of free & freemium 2D game development tools (sprite sheet packers,
 - **[FrameSprite Sprite Animation Timing Calculator](https://www.framesprite.com/tools/sprite-animation-timing-calculator)** — Free browser FPS / millisecond frame-hold / cycle duration calculator for tuning walk, idle, and attack loops.
 - **[Free Texture Packer](https://free-tex-packer.com/)** — Open-source (MIT) browser & desktop texture atlas packer with JSON, Unity, Phaser, PixiJS, and Cocos2d export formats.
 - **[Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/)** — Free browser sprite sheet packer & HTML5 canvas remapper supporting drag-and-drop packing and XML/JSON/CSS output.
+- **[SpriteSheetMaker Splitter](https://spritesheetmaker.io/sprite-sheet-splitter?utm_source=github&utm_medium=outbound_pr&utm_campaign=active_hunt_202612)** — Free browser splitter for regular-grid sprite sheets. Exports individual PNG frames.
 - **[TexturePacker](https://www.codeandweb.com/texturepacker)** *(Freemium)* — Desktop sprite sheet packer with a free Essential mode and paid Pro features (polygon trimming, advanced compression, CLI automation).
 
 ---
